@@ -19,6 +19,7 @@ Individuals and teams use the same design:
 |---|---|---|
 | [circle](https://github.com/circle-platforms/circle) | The agent, in the terminal and in its own window: it reads and edits code, runs commands after asking, drives a browser and device terminals (SSH, Telnet) as a person would, and uses secrets by name so the model never sees them | [Documentation](https://circle-platforms.github.io/circle/) · [Quickstart](https://circle-platforms.github.io/circle/quickstart/) |
 | [circle-hub](https://github.com/circle-platforms/circle-hub) | The hub: a standard MCP server that verifies results and never generates them, with task packs, a content-addressed knowledge tree per product line and version, read-only connectors to business systems, append-only records and a read-only console | [Documentation](https://circle-platforms.github.io/circle-hub/) · [Design](https://github.com/circle-platforms/circle-hub/blob/main/docs/design/README.md) ([English](https://github.com/circle-platforms/circle-hub/blob/main/docs/design/en/README.md)) · [Compatibility matrix](https://github.com/circle-platforms/circle-hub/blob/main/docs/compatibility.md) |
+| [circle-design](https://github.com/circle-platforms/circle-design) | The design system the Circle workbench and the circle-hub console share: design tokens, components with interactive examples and their rules, and showcase screens, in dark and light themes | [Gallery](https://circle-platforms.github.io/circle-design/) · [README](https://github.com/circle-platforms/circle-design/blob/main/README.md) (in Chinese) |
 
 ## Where we are heading
 
@@ -39,7 +40,7 @@ This is the direction, not what ships today; see each repository for its current
 
 ## Status and contributing
 
-Both repositories are under development and are not supported production releases. Maintainers track cross-repository work on the [internal Circle platforms project board](https://github.com/orgs/circle-platforms/projects/1), which is not accessible to public visitors. Public plans and open work are recorded in [circle Issues](https://github.com/circle-platforms/circle/issues) and [circle-hub Issues](https://github.com/circle-platforms/circle-hub/issues). Each repository has its own `CONTRIBUTING.md` and an `AGENTS.md` for coding agents; security reports go through that repository's private vulnerability reporting (see [SECURITY](https://github.com/circle-platforms/.github/blob/main/SECURITY.md)).
+All three repositories are under development and are not supported production releases. Maintainers track cross-repository work on the [internal Circle platforms project board](https://github.com/orgs/circle-platforms/projects/1), which is not accessible to public visitors. Public plans and open work are recorded in [circle Issues](https://github.com/circle-platforms/circle/issues), [circle-hub Issues](https://github.com/circle-platforms/circle-hub/issues) and [circle-design Issues](https://github.com/circle-platforms/circle-design/issues). Each repository has its own `CONTRIBUTING.md` and an `AGENTS.md` for coding agents; security reports go through that repository's private vulnerability reporting (see [SECURITY](https://github.com/circle-platforms/.github/blob/main/SECURITY.md)).
 
 ---
 
@@ -62,6 +63,7 @@ Both repositories are under development and are not supported production release
 
 - [circle](https://github.com/circle-platforms/circle)：agent，终端里用，也有自己的窗口。读代码、改文件，运行命令前先问你；能像人一样操作浏览器和设备终端（SSH、Telnet）；密钥按名字引用，模型看不到真实值。入口：[文档](https://circle-platforms.github.io/circle/) · [快速开始](https://circle-platforms.github.io/circle/quickstart/)
 - [circle-hub](https://github.com/circle-platforms/circle-hub)：Hub，一个只校验、不生成的标准 MCP 服务器。有任务包、按产品线和版本组织的内容寻址知识树、对业务系统的只读连接器、只追加的记录和只读控制台。入口：[文档](https://circle-platforms.github.io/circle-hub/) · [设计](https://github.com/circle-platforms/circle-hub/blob/main/docs/design/README.md) · [兼容矩阵](https://github.com/circle-platforms/circle-hub/blob/main/docs/compatibility.md)
+- [circle-design](https://github.com/circle-platforms/circle-design)：Circle 工作台与 circle-hub 控制台共用的设计规范、组件库和精选画面，深色和浅色两套主题，每个组件都有可交互的示例和规则。入口：[展示站](https://circle-platforms.github.io/circle-design/) · [说明](https://github.com/circle-platforms/circle-design/blob/main/README.md)
 
 ### 发展方向
 
@@ -82,4 +84,4 @@ Both repositories are under development and are not supported production release
 
 ### 状态与参与
 
-两个仓库都在开发中，不是受支持的生产发行。跨仓工作看板供维护者内部使用，公开访客无法访问；公开计划与待办见上面两个仓库的 Issues。各仓库有自己的 `CONTRIBUTING.md` 和给编程助手的 `AGENTS.md`；安全问题通过所在仓库的私密漏洞报告提交（见 [SECURITY](https://github.com/circle-platforms/.github/blob/main/SECURITY.md)）。
+三个仓库都在开发中，不是受支持的生产发行。跨仓工作看板供维护者内部使用，公开访客无法访问；公开计划与待办见上面三个仓库的 Issues。各仓库有自己的 `CONTRIBUTING.md` 和给编程助手的 `AGENTS.md`；安全问题通过所在仓库的私密漏洞报告提交（见 [SECURITY](https://github.com/circle-platforms/.github/blob/main/SECURITY.md)）。
